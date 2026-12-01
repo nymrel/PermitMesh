@@ -42,7 +42,7 @@
       "evidence": [
         {
           "type": "repository",
-          "ref": "JalenBuildsHub/PermitMesh:README.md"
+          "ref": "nymrel/PermitMesh:README.md"
         }
       ]
     },
@@ -54,11 +54,11 @@
       "evidence": [
         {
           "type": "repository",
-          "ref": "JalenBuildsHub/PermitMesh:README.md"
+          "ref": "nymrel/PermitMesh:README.md"
         },
         {
           "type": "test",
-          "ref": "JalenBuildsHub/PermitMesh:python -m unittest discover -s tests -v"
+          "ref": "nymrel/PermitMesh:python -m unittest discover -s tests -v"
         }
       ]
     },
